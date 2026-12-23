@@ -124,6 +124,14 @@ All state is held in a single `model.Data` value that is passed by pointer. Reco
 - **Sort and binary search work in place:** searching by ID sorts the array by ID first.
 - Medication, inpatient rooms, insurance claims (e.g. BPJS) and specialist scheduling are outside the scope of an outpatient MCU flow.
 
+## Diagrams
+
+The design diagrams are drawn in [draw.io](https://app.diagrams.net/#G19n5uSxm1xXmEafY8LuxPX0VBFRlIRUE-) (`MCU.drawio`, one diagram per page):
+
+- **Flowcharts:** overall application flow, login, binary search, selection sort, insertion sort, add data and status change.
+- **UML:** use case, state (patient status), class (data structures) and sequence (one visit from registration to conclusion).
+- **Structure:** package architecture and the menu hierarchy per role.
+
 ## Limitations and ideas
 
 - Data lives in memory only and is lost when the program exits. Saving to a file (JSON or CSV) is the natural next step.
