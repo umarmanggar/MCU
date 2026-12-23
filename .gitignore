@@ -1,1 +1,35 @@
-/.vscode
+# Compiled binaries
+/mcu
+/mcu.exe
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries, coverage and profiling output
+*.test
+*.out
+*.prof
+coverage.*
+
+# Go workspace and vendored dependencies
+go.work
+go.work.sum
+/vendor/
+
+# Editors and IDEs
+/.vscode/
+/.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.*
